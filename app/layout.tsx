@@ -13,21 +13,26 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://devotedayush.github.io/"),
   title: "Ayushman — Aspiring to be a human",
   description:
     "A public record of what Ayushman is attempting, producing, and learning—updated weekly.",
+  alternates: {
+    canonical: "/ayushman-human/",
+  },
   openGraph: {
     title: "Ayushman — Aspiring to be a human",
     description:
       "A public record of what I’m attempting, producing, and learning—updated weekly.",
     type: "website",
-    images: [{ url: "/og.png", width: 1729, height: 910, alt: "Ayushman — Aspiring to be a human" }],
+    url: "/ayushman-human/",
+    images: [{ url: "/ayushman-human/og.png", width: 1729, height: 910, alt: "Ayushman — Aspiring to be a human" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Ayushman — Aspiring to be a human",
     description: "A personal R&D log, updated weekly.",
-    images: ["/og.png"],
+    images: ["/ayushman-human/og.png"],
   },
 };
 
